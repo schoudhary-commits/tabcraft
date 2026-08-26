@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "TabCraft — Visual New Tab & Bookmark Workspace",
+  "version": "1.0.0",
+  "description": "Craft your web, your way. Premium visual bookmark workspace and new tab manager.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage",
+    "bookmarks",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "action": {
+    "default_title": "TabCraft Quick Save"
+  },
+  "commands": {
+    "quick-save": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+Y",
+        "mac": "Command+Shift+Y"
+      },
+      "description": "Quick save current active tab to TabCraft Inbox"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

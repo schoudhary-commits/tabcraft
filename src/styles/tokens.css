@@ -1,0 +1,67 @@
+:root {
+  /* Color Palette - Transparent Dark Obsidian Base */
+  --bg-obsidian: #080C14;
+  --bg-obsidian-secondary: #0D1322;
+  --surface-dark: #121A2D;
+  --surface-card: rgba(10, 15, 25, 0.15);
+  --surface-card-hover: rgba(15, 22, 35, 0.25);
+  --surface-glass: rgba(255, 255, 255, 0.03);
+  --surface-glass-hover: rgba(255, 255, 255, 0.07);
+
+  /* Glass Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.14);
+  --border-hover: rgba(255, 255, 255, 0.22);
+  --border-focus: rgba(6, 182, 212, 0.5);
+
+  /* Accents */
+  --accent-cyan: #06B6D4;
+  --accent-cyan-glow: rgba(6, 182, 212, 0.25);
+  --accent-teal: #14B8A6;
+  --accent-purple: #8B5CF6;
+  --accent-purple-glow: rgba(139, 92, 246, 0.25);
+  --accent-emerald: #10B981;
+  --accent-amber: #F59E0B;
+  --accent-rose: #F43F5E;
+
+  /* Typography */
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+  --text-disabled: #64748B;
+
+  /* Elevation & Shadows */
+  --shadow-card: inset 0 1px 0 0 rgba(255, 255, 255, 0.08), 0 8px 32px 0 rgba(0, 0, 0, 0.35);
+  --shadow-glow-cyan: 0 0 25px -5px rgba(6, 182, 212, 0.3);
+  --shadow-glow-purple: 0 0 25px -5px rgba(139, 92, 246, 0.3);
+
+  /* Radius System */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 9999px;
+
+  /* Transition Curves */
+  --ease-smooth: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.light {
+  --bg-obsidian: #F1F5F9;
+  --bg-obsidian-secondary: #E2E8F0;
+  --surface-dark: #FFFFFF;
+  --surface-card: rgba(255, 255, 255, 0.45);
+  --surface-card-hover: rgba(255, 255, 255, 0.65);
+  --surface-glass: rgba(0, 0, 0, 0.03);
+  --surface-glass-hover: rgba(0, 0, 0, 0.06);
+
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --border-medium: rgba(0, 0, 0, 0.15);
+  --border-hover: rgba(0, 0, 0, 0.25);
+
+  --text-primary: #0F172A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
